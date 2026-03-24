@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premnath E — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">P<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-tag">Available for opportunities</div>
+    <h1 class="hero-name">
+      Premnath<br/>
+      <span class="line2">E.</span>
+    </h1>
+    <p class="hero-sub">
+      A passionate student & developer who builds things for the web.
+      Turning ideas into clean, functional experiences.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View My Work →</a>
+      <a href="#contact" class="btn-secondary">Get In Touch</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      scroll
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">About Me</div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <h2 class="section-title">Who I am</h2>
+        <p>Hey! I'm <strong>Premnath E</strong>, a curious and driven student with a passion for technology and building things from scratch.</p>
+        <p>I'm constantly learning — whether it's a new programming language, a framework, or a creative way to solve a problem. I believe in <strong>building in public</strong> and sharing my journey.</p>
+        <p>When I'm not coding, I'm exploring new tech, reading about AI, or working on side projects that challenge me to grow.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">5+</div>
+            <div class="stat-label">Skills Learned</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Curiosity</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual reveal">
+        <div class="about-box ab1">👨‍💻</div>
+        <div class="about-box ab2"><strong>CSE</strong>Student</div>
+        <div class="about-box ab3">Open to work</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">Skills</div>
+    <h2 class="section-title">What I work with</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML & CSS</div>
+        <div class="skill-desc">Building structured, responsive and beautiful web pages from scratch with semantic HTML and modern CSS.</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="88%" style="width:0%"></div></div>
+        <div class="skill-level">Advanced — 88%</div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚡</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-desc">Creating dynamic, interactive experiences with vanilla JS, DOM manipulation, and modern ES6+ features.</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75%" style="width:0%"></div></div>
+        <div class="skill-level">Intermediate — 75%</div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚛️</div>
+        <div class="skill-name">React</div>
+        <div class="skill-desc">Building component-based UIs and single-page applications with React hooks and modern patterns.</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="65%" style="width:0%"></div></div>
+        <div class="skill-level">Intermediate — 65%</div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-desc">Writing clean Python scripts for automation, data processing, and backend logic.</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%" style="width:0%"></div></div>
+        <div class="skill-level">Intermediate — 70%</div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🗄️</div>
+        <div class="skill-name">Git & GitHub</div>
+        <div class="skill-desc">Version control, collaboration, branching strategies, and deploying projects with GitHub Pages.</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="72%" style="width:0%"></div></div>
+        <div class="skill-level">Intermediate — 72%</div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🤖</div>
+        <div class="skill-name">AI & APIs</div>
+        <div class="skill-desc">Integrating AI APIs like Claude into web apps to build intelligent, AI-powered experiences.</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="60%" style="width:0%"></div></div>
+        <div class="skill-level">Learning — 60%</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">Projects</div>
+    <h2 class="section-title">Things I've built</h2>
+    <div class="projects-grid">
+
+      <div class="project-card featured reveal">
+        <div class="project-thumb pt-quiz">⚡</div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag green">AI-Powered</span>
+            <span class="tag blue">React</span>
+            <span class="tag">Claude API</span>
+            <span class="tag">Featured</span>
+          </div>
+          <div class="project-name">QuizZone</div>
+          <div class="project-desc">An AI-powered quiz generator that turns any syllabus or PDF into interactive multiple-choice quizzes. Features difficulty settings, countdown timer, instant feedback, and graphical results.</div>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb pt-portfolio">🌟</div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag green">HTML/CSS</span>
+            <span class="tag blue">JS</span>
+          </div>
+          <div class="project-name">Portfolio Website</div>
+          <div class="project-desc">This very portfolio — designed and built with pure HTML, CSS & JavaScript with smooth animations and custom cursor.</div>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb pt-study">📚</div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag green">Python</span>
+            <span class="tag">Automation</span>
+          </div>
+          <div class="project-name">Study Planner</div>
+          <div class="project-desc">A smart study planner that helps students organize their schedule, track progress, and stay on top of deadlines.</div>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrapper">
+      <div class="section-label" style="justify-content:center">Contact</div>
+      <h2 class="section-title reveal">Let's work<br/>together</h2>
+      <p class="reveal">I'm always open to new opportunities, collaborations, or just a friendly chat about tech. Feel free to reach out!</p>
+      <div class="contact-links reveal">
+        <a href="mailto:premnath@email.com" class="contact-link">
+          <span class="icon">📧</span> premnath@email.com
+        </a>
+        <a href="#" class="contact-link" id="github-link">
+          <span class="icon">🐙</span> GitHub
+        </a>
+        <a href="#" class="contact-link">
+          <span class="icon">💼</span> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>Designed & Built by <span>Premnath E</span></div>
+    <div>© 2025 · Made with <span>♥</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
